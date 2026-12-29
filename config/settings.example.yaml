@@ -1,0 +1,27 @@
+ui:
+  enabled: ZMIEN_MNIE
+  size: ZMIEN_MNIE
+  captions: ZMIEN_MNIE
+
+# Ciagle nasluchiwanie - bez "hey Jarvis". Mikrofon jest otwarty caly czas, VAD sam wykrywa mowe.
+vad:
+  threshold: ZMIEN_MNIE
+  silence_ms: ZMIEN_MNIE
+  preroll_ms: ZMIEN_MNIE
+  min_speech_ms: ZMIEN_MNIE
+  max_utterance_s: ZMIEN_MNIE
+  deaf_after_speech_ms: ZMIEN_MNIE
+  barge_in: ZMIEN_MNIE
+  barge_in_threshold: ZMIEN_MNIE
+
+stt: ZMIEN_MNIE
+llm:
+  ollama_host: ZMIEN_MNIE
+  local_model: ZMIEN_MNIE
+  num_ctx: ZMIEN_MNIE
+  num_predict: ZMIEN_MNIE
+  temperature: ZMIEN_MNIE
+  system_prompt: ZMIEN_MNIE
+tts: ZMIEN_MNIE
+memory: ZMIEN_MNIE
+mikrotik: ZMIEN_MNIE
