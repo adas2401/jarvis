@@ -1,0 +1,7 @@
+.venv/
+venv/
+data/
+config/settings.yaml
+__pycache__/
+.DS_Store
+*.sqlite3

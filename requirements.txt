@@ -1,0 +1,11 @@
+sounddevice
+numpy
+torch
+silero-vad
+mlx-whisper
+httpx
+chromadb
+psutil
+pyyaml
+routeros-api
+PySide6
